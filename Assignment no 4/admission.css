@@ -1,0 +1,89 @@
+
+.navbar {
+    background-color: #153657;
+    padding:15px 0;
+}
+
+.logo-icon {
+    background-color: #f5b82e;
+    color: #153657;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.navbar-nav {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.navbar-nav .nav-link {
+    color: white !important;
+    font-size: 14px;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #f5b82e !important;
+}
+
+/* Show links on desktop */
+@media (min-width: 992px) {
+    .navbar-collapse {
+        display: flex !important;
+    }
+}
+
+.admission {
+    background-color: #eaf1f9;
+}
+
+.block {
+    background-color: white;
+    width: 550px;
+    max-width: 92%;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    margin: auto;
+}
+
+.form-field {
+    margin-bottom: 18px;
+}
+
+.form-field label {
+    font-weight: bold;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+    width: 100%;
+}
+
+.submit-btn {
+    margin-top: 20px;
+}
+
+.text-center{
+    color:black;
+}
+
+.form-label{
+    color:#178ff9;
+}
+
+.form-control{
+    background-color: white;
+}
+
+.form-select{
+    background-color: white;
+    color: black;
+}

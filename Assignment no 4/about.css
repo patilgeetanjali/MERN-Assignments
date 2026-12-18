@@ -1,0 +1,104 @@
+.navbar {
+    background-color: #153657;
+    padding:15px 0;
+}
+
+.logo-icon {
+    background-color: #f5b82e;
+    color: #153657;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.navbar-nav {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.navbar-nav .nav-link {
+    color: white !important;
+    font-size: 14px;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #f5b82e !important;
+}
+
+/* Show links on desktop */
+@media (min-width: 992px) {
+    .navbar-collapse {
+        display: flex !important;
+    }
+}
+
+.container{
+    height:fit-content;
+}
+
+.banner{
+    width:100%;
+    padding:60px;
+    height: 300px;
+    background-color: rgb(33 55 141);
+}
+.banner h1{
+    font:bolder;
+}
+.banner h5{
+    color:rgb(142 193 233);
+    font:bold;
+    padding:10px;
+}
+.aboutUs{
+    background-color: #1e293b;
+}
+.gap-6 {
+    gap: 0.5rem;
+}
+.py-8 {
+    padding-block: 1.75rem;
+    padding-left: 10.5rem;
+    padding-right: 10.5rem;
+}
+.block{
+    height: 100px;
+}
+.abody{
+    background-color: oklch(0.21 0.04 265.77);
+}
+.MissionVision{
+    padding-top:64px;
+    padding-left: 200px;
+    padding-right: 100px;
+    padding-bottom: 80px;
+}
+.card{
+    width:500px;
+    background-color: oklch(0.24 0.06 274.13);
+}
+
+.Story {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    background-color: oklch(0.21 0.04 265.77);
+}
+
+.Story .card {
+    width: 100%;
+    max-width: 1000px;
+    background-color: oklch(0.24 0.06 274.13);
+    color: white;
+    border-radius: 10px;
+}
+
+.Story .card-body {
+    padding: 35px;
+}

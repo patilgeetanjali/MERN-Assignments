@@ -1,0 +1,266 @@
+.body{
+    background-color: rgb(15 23 42);
+}
+.navbar {
+    background-color: #153657;
+    padding:15px 0;
+}
+
+.logo-icon {
+    background-color: #f5b82e;
+    color: #153657;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.navbar-nav {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.navbar-nav .nav-link {
+    color: white !important;
+    font-size: 14px;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #f5b82e !important;
+}
+
+/* Show links on desktop */
+@media (min-width: 992px) {
+    .navbar-collapse {
+        display: flex !important;
+    }
+}
+
+.container{
+    height:fit-content;
+}
+
+.banner{
+    width:100%;
+    padding:60px;
+    height: 250px;
+    background-color: rgb(33 55 141);
+}
+.banner h1{
+    font:bolder;
+}
+.banner h5{
+    color:rgb(142 193 233);
+    font:bold;
+    padding:10px;
+}
+
+.contact-section {
+    background-color: #0f172a;
+    padding: 15px 0;
+    min-height: 100vh;
+}
+
+/* Left Information Cards */
+
+.info-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 18px;
+    padding: 25px;
+    margin-bottom: 22px;
+    min-height: 110px;
+}
+
+.icon-box {
+    width: 55px;
+    height: 55px;
+    min-width: 55px;
+    background-color: #1e3054;
+    color: #2563eb;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+}
+
+.info-card small {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.info-card h6 {
+    color: #f1f5f9;
+    margin: 5px 0;
+    font-weight: bold;
+}
+
+.info-card p {
+    color: #64748b;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* Office Hours */
+
+.hours-card {
+    background: linear-gradient(120deg, #2563eb, #4338ca);
+    padding: 27px;
+    border-radius: 18px;
+    color: white;
+    margin-top: 22px;
+}
+
+.hours-card h5 {
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.hours-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+    font-size: 14px;
+}
+
+.hours-row:last-child {
+    border-bottom: none;
+}
+
+.hours-row strong {
+    font-weight: bold;
+}
+
+.closed {
+    color: #93c5fd;
+}
+
+/* Contact Form */
+
+.form-card {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 18px;
+    padding: 38px;
+    height: 100%;
+}
+
+.form-card h4 {
+    color: #f1f5f9;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.form-description {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+.form-card label {
+    display: block;
+    color: #cbd5e1;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 9px;
+}
+
+.form-control,
+.form-select {
+    background-color: #1e293b;
+    color: #e2e8f0;
+    border: 1px solid #475569;
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 14px;
+}
+
+.form-control::placeholder {
+    color: #64748b;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: #1e293b;
+    color: white;
+    border-color: #2563eb;
+    box-shadow: none;
+}
+
+.form-select option {
+    background-color: #1e293b;
+    color: white;
+}
+
+textarea.form-control {
+    resize: none;
+}
+
+/* Send Button */
+
+.send-btn {
+    width: 100%;
+    padding: 17px;
+    border: none;
+    border-radius: 12px;
+    background-color: #155df5;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.send-btn:hover {
+    background-color: #2563eb;
+}
+
+.privacy-text {
+    text-align: center;
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .form-card {
+        padding: 22px;
+    }
+
+    .hours-row {
+        font-size: 12px;
+    }
+
+    .contact-section {
+        padding: 25px 0;
+    }
+}
+
+@media (max-width: 767px) {
+    .info-card {
+        padding: 18px;
+    }
+
+    .form-card {
+        padding: 22px;
+    }
+
+    .hours-card {
+        padding: 20px;
+    }
+}
+

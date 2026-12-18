@@ -1,0 +1,41 @@
+body{
+    background: linear-gradient(135deg,rgb(105 112 215), rgb(113 87 179));
+}
+
+.block {
+    background-color: #f9f9f9;
+    width: 450px;
+    max-width: 92%;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    margin:200px;
+    margin-left: 550px;
+}
+
+h2 {
+    font-weight: bold;
+    color: #333;
+}
+
+p{
+    color: gray;
+}
+
+.form-label{
+    color: black;
+}
+
+.form-control{
+    background-color: white;
+    color: black;
+}
+
+.submit-btn{
+    padding-top: 20px;
+}
+
+.footer p{
+    text-align: center;
+    padding-top: 10px;
+}
