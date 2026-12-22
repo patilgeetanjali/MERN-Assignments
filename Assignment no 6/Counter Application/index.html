@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link rel="stylesheet" href="counter.css">
+</head>
+<body>
+    <section class="counter">
+        <div class="header">
+            <div class="heading">
+                <h1>Counter Application</h1>
+            </div>
+            <div class="screen">
+                <h1 class="digit" id="digit">0</h1>
+            </div>
+            <div class="operations">
+                <button class="btn-solid btn-styled theme-danger" id="decrement" onclick=decrement()>- Decrement</button>
+                <button class="btn-solid btn-styled theme-success" id="increment" onclick=increment()>+ Increment</button>
+                <button class="btn-solid btn-styled theme-secondary"  id="reset" onclick=reset()>Reset</button>
+            </div>
+        </div>
+    </section>
+    <script>
+        let counter =0
+        const digit=document.getElementById("digit")
+        function increment(){
+            counter++
+            digit.innerHTML=counter
+            color()
+        }
+        function decrement(){
+            counter--
+            digit.innerHTML=counter
+            color()
+        }
+        function reset(){
+            counter=0
+            digit.innerHTML=0
+            color()
+        }
+        function color(){
+            if(counter>0){
+                digit.style.color="green"
+            }
+            if(counter<0)
+            {
+                digit.style.color="red"
+            }
+            if(counter==0){
+                digit.style.color="black"
+            }
+        }
+    </script>
+</body>
+</html>

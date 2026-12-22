@@ -1,0 +1,55 @@
+body{
+    background-color: #e6f0fc;
+}
+
+.counter{
+    margin: 10%;
+    margin-left: 30%;
+}
+.header{
+    width: 600px;
+    height: 400px;
+    padding: 20px;
+    align-self: center;
+    font-weight: bold;
+    border-radius: 20px;
+    background-color: white;
+}
+.heading h1 {
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+.screen {
+    background-color: rgb(186, 185, 185);
+    height: 100px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.screen h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    font-weight: bold;
+    font-size: 50px;
+    margin: 0;
+}
+
+.operations{
+    display: flex;
+    margin-top: 30px;
+    padding: 20px;
+}
+.btn-solid{
+    width: 160px;
+    margin: 2px;
+    font-weight: bold;
+    height: 50px;
+}
+
+
